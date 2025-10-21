@@ -1,0 +1,22 @@
+.header
+{
+  display: flex;
+}
+
+
+.right-section 
+{
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+
+}
+
+.right-section > div
+{
+
+  width: 100px;
+  justify-content: space-between;
+  gap: 10px;
+
+}
